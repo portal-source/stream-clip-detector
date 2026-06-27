@@ -1,0 +1,54 @@
+{
+  "campaign": {
+    "name": "example_campaign",
+    "enabled": true,
+    "description": "Template campaign — copy this file and edit for a real run."
+  },
+  "streams": [
+    {
+      "label": "example_stream_1",
+      "platform": "kick",
+      "url": "https://kick.com/example-channel",
+      "poll_interval_seconds": 5
+    }
+  ],
+  "detection": {
+    "rolling_window_seconds": 120,
+    "zscore_threshold": 2.5,
+    "audio_weight": 0.30,
+    "engagement_weight": 0.70,
+    "cooldown_seconds": 90
+  },
+  "clipping": {
+    "pre_roll_seconds": 8,
+    "post_roll_seconds": 4,
+    "formats": [
+      {
+        "name": "vertical",
+        "aspect_ratio": "9:16",
+        "min_seconds": 20,
+        "max_seconds": 35
+      },
+      {
+        "name": "standard",
+        "aspect_ratio": "16:9",
+        "min_seconds": 40,
+        "max_seconds": 55
+      }
+    ]
+  },
+  "overlay": {
+    "enabled": true,
+    "template": "overlays/default_lower_third.png",
+    "title_text": "{stream_label} — big moment",
+    "font": "overlays/fonts/Inter-Bold.ttf",
+    "font_size": 48,
+    "font_color": "white",
+    "position": "bottom_center"
+  },
+  "output": {
+    "directory": "clips",
+    "filename_pattern": "{campaign}_{stream_label}_{format}_{timestamp}.mp4"
+  },
+  "secrets_note": "Stream credentials and API keys belong in a .env file, not in this campaign config."
+}
