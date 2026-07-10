@@ -1,0 +1,34 @@
+[
+  {
+    "_note": "EXAMPLE \u00e2\u20ac\u201d Kick program template. Apply at kick.com once you have a following. Odablock OSRS = $30/1K.",
+    "id": "example-kick-program-osrs",
+    "campaign_type": "live_kick",
+    "platform": "kick_program",
+    "creator_name": "Odablock",
+    "kick_channel": "odablock",
+    "streamer_slug": "odablock",
+    "campaign_name": "Kick Clipping Program \u00e2\u20ac\u201d Odablock (EXAMPLE)",
+    "content_category": "osrs",
+    "rate_per_1k_views": 30.0,
+    "rate_currency": "USD",
+    "required_hashtags": [
+      "#kick",
+      "#kickstreaming"
+    ],
+    "extra_hashtags": [
+      "#Odablock",
+      "#OSRS",
+      "#OldSchoolRuneScape"
+    ],
+    "source_url": "https://kick.com",
+    "submission_url": "https://kick.com/creator/clipping-program/submit",
+    "platforms_tracked": [
+      "tiktok",
+      "youtube_shorts"
+    ],
+    "max_clips_session": 10,
+    "active": false,
+    "added_at": "2026-06-16T00:00:00",
+    "last_modified": "2026-06-16T00:00:00"
+  }
+]

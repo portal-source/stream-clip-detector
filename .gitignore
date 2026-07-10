@@ -1,31 +1,22 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual environments
-.venv/
-venv/
-env/
-ENV/
-
-# Distribution / packaging
-build/
-dist/
-*.egg-info/
-.eggs/
-
-# Environment variables & secrets
+# Secrets — never commit
 .env
 .env.*
-campaigns/*.local.json
+!.env.example
+client_secrets*.json
+client_secrets*.bak
+youtube_token*
+*.pickle
 *.pem
 
-# Generated clips & logs (keep the folders, ignore their contents)
+# Local working state (real campaign list stays local; example ships instead)
+campaigns.json
 clips/*
 !clips/.gitkeep
 logs/*
 !logs/.gitkeep
+status/*
+!status/.gitkeep
+_reset_backup/
 
 # Media scratch files
 *.mp4
@@ -35,13 +26,16 @@ logs/*
 *.mp3
 *.tmp
 
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
 # IDE / OS
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-
-# Testing / coverage
-.pytest_cache/
-.coverage
-htmlcov/
+desktop.ini

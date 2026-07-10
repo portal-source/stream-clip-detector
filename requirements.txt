@@ -1,5 +1,18 @@
-numpy>=1.26.0
-scipy>=1.11.0
-ffmpeg-python>=0.2.0
-requests>=2.31.0
-python-dotenv>=1.0.0
+# Core
+requests
+python-dotenv
+flask  # web_dashboard.py only
+
+# Stream capture (provide the CLI tools the pipeline shells out to)
+streamlink
+yt-dlp
+
+# YouTube upload (optional — only needed if you enable uploading)
+google-auth
+google-auth-oauthlib
+google-api-python-client
+
+# AI titles/captions (optional — falls back to heuristics without a key)
+anthropic
+
+# ffmpeg is required but is NOT a pip package: install it and put it on PATH.
